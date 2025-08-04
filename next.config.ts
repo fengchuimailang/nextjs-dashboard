@@ -23,6 +23,7 @@ const nextConfig: NextConfig = {
   },
   // 开发服务器配置
   experimental: {
+    // ppr: 'incremental',
     // 启用更稳定的 HMR
     turbo: {
       rules: {
